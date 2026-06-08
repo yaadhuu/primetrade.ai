@@ -1,0 +1,5 @@
+python-binance==1.0.36
+pydantic
+python-dotenv
+typer
+pytest
